@@ -1,0 +1,98 @@
+.results-heading,
+.export-caption {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+.results-heading > .cta {
+  margin: 0;
+  font-size: 14px;
+  gap: 10px;
+}
+.results .export-dialog.glass {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  width: min(440px, calc(100vw - 32px));
+  max-height: calc(100dvh - 32px);
+  padding: clamp(20px, 4vw, 32px);
+  background: linear-gradient(145deg, #293b43fa, #1b2634fa);
+  color: #f5f6f7;
+}
+.export-dialog::backdrop {
+  background: #080e15b3;
+  backdrop-filter: blur(6px);
+}
+.export-caption {
+  justify-content: flex-start;
+  gap: 8px;
+  color: #73fb58;
+  font-size: 13px;
+  font-weight: 700;
+}
+.export-caption button {
+  display: grid;
+  place-items: center;
+  margin-left: auto;
+  border-radius: 10px;
+  width: 34px;
+  height: 34px;
+  color: #cbd6dd;
+}
+.export-caption button:hover {
+  background: #ffffff18;
+  color: white;
+}
+.export-dialog h2 {
+  font-size: clamp(21px, 5vw, 26px);
+  font-weight: 800;
+  margin: 12px 0 6px;
+}
+.export-dialog p {
+  color: #bac7d0;
+  font-size: 14px;
+}
+.export-dialog label {
+  display: block;
+  margin-top: 20px;
+  font-size: 14px;
+  font-weight: 650;
+}
+.export-dialog input {
+  display: block;
+  margin-top: 7px;
+  width: 100%;
+  min-width: 0;
+  font:
+    500 16px/1.4 'Montserrat Variable',
+    sans-serif;
+  background: #101b286b;
+  color: white;
+  border: 1px solid #ffffff3d;
+  border-radius: 12px;
+  padding: 12px 14px;
+}
+.export-dialog input:focus {
+  outline: 2px solid #73fb58;
+  outline-offset: 1px;
+}
+.export-dialog input::placeholder {
+  color: #94a4b3;
+}
+.export-dialog .cta {
+  margin-top: 24px;
+  width: 100%;
+  gap: 9px;
+}
+.export-dialog .cta:disabled {
+  background: #ffffff14;
+  color: #acbac5;
+  box-shadow: none;
+  cursor: not-allowed;
+}
+.export-dialog [role='alert'] {
+  margin-top: 12px;
+  color: #ffa2be;
+}

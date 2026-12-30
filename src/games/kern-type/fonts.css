@@ -1,0 +1,36 @@
+@font-face {
+  font-family: 'KT Playfair Display';
+  font-weight: 700;
+  font-display: swap;
+  src: url('./fonts/PlayfairDisplay_700Bold.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'KT Montserrat';
+  font-weight: 700;
+  font-display: swap;
+  src: url('./fonts/Montserrat_700Bold.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'KT Oswald';
+  font-weight: 400;
+  font-display: swap;
+  src: url('./fonts/Oswald_400Regular.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'KT Lora';
+  font-weight: 400;
+  font-display: swap;
+  src: url('./fonts/Lora_400Regular.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'KT Playfair Display';
+  font-weight: 400;
+  font-display: swap;
+  src: url('./fonts/PlayfairDisplay_400Regular.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'KT Lora';
+  font-weight: 700;
+  font-display: swap;
+  src: url('./fonts/Lora_700Bold.woff2') format('woff2');
+}

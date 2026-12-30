@@ -1,0 +1,230 @@
+.project {
+  --pad: clamp(20px, 2vw, 34px);
+  --gap: clamp(14px, 1.4vw, 22px);
+}
+.project header,
+.project h2,
+.project-games a > div,
+.project footer {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.project header {
+  justify-content: space-between;
+  margin: 4px 0 24px;
+}
+.project h1,
+.project-intro h2 {
+  font-size: clamp(36px, 3vw, 48px);
+  font-weight: 900;
+  line-height: 1.13;
+  letter-spacing: -0.035em;
+}
+.project header span,
+.project footer span {
+  color: #afbdcb;
+  font-size: 13px;
+}
+.project p,
+.project li {
+  margin: 0;
+  color: #c3ced9;
+  line-height: 1.6;
+  text-wrap: pretty;
+}
+.project strong {
+  color: #f5f6f7;
+}
+.project-intro {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  align-items: center;
+  padding: var(--pad) 4%;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 82% 108%, #d344884a, transparent 45%),
+    linear-gradient(112deg, #253642, #1e2839 65%, #302843);
+}
+.project-intro h2 span {
+  color: #f95ca1;
+}
+.project-intro p {
+  max-width: 660px;
+  font-size: clamp(14px, 1vw, 16px);
+  margin-top: 12px;
+}
+.project-art {
+  position: relative;
+  display: grid;
+  place-items: center;
+  isolation: isolate;
+}
+.project-art:before {
+  content: '';
+  position: absolute;
+  inset: -90px -50%;
+  background: radial-gradient(#bed3ff3a 1px, transparent 1.3px) center/20px 20px;
+  mask-image: linear-gradient(90deg, transparent 15%, black 60%, transparent);
+  pointer-events: none;
+}
+.project-art > div {
+  grid-area: 1/1;
+  width: clamp(94px, 9vw, 154px);
+  aspect-ratio: 0.86;
+  display: grid;
+  place-items: center;
+  backdrop-filter: blur(12px);
+  border: 1px solid color-mix(in srgb, var(--tint) 48%, #ffffff44);
+  background: linear-gradient(
+    145deg,
+    color-mix(in srgb, var(--tint) 18%, #203040d9),
+    #1a2636cb
+  );
+  border-radius: 16%;
+  box-shadow:
+    inset 1px 1px 2px #ffffff42,
+    0 12px 26px #050a1670;
+}
+.project-art > div:first-child {
+  transform: translate(-80%, 5%) rotate(-15deg);
+}
+.project-art > div:nth-child(2) {
+  z-index: 1;
+  transform: translateY(-5%);
+}
+.project-art > div:last-child {
+  transform: translate(80%, 5%) rotate(15deg);
+}
+.project-art svg {
+  width: 74%;
+}
+.project-title {
+  font-size: 24px;
+  margin: 27px 0 16px;
+  font-weight: 800;
+  letter-spacing: -0.6px;
+}
+.project-games,
+.project-info {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--gap);
+}
+.project-games a,
+.project-info section {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: var(--pad);
+}
+.project-games a {
+  background:
+    radial-gradient(
+      ellipse at right bottom,
+      color-mix(in srgb, var(--tint) 16%, transparent),
+      transparent 74%
+    ),
+    #2d3c4a66;
+}
+.project-games h3,
+.project-info h2 {
+  font-size: clamp(18px, 1.35vw, 22px);
+  font-weight: 800;
+  line-height: 1.25;
+}
+.project-games svg,
+.project-games strong {
+  color: var(--tint);
+}
+.project-games svg:last-child {
+  margin-left: auto;
+}
+.project-games strong {
+  margin-top: auto;
+  font-size: 13px;
+}
+.project-games a:hover {
+  translate: 0 -3px;
+}
+.project-info {
+  margin-top: var(--gap);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  --tone: #53f53d;
+}
+.project-info h2 svg,
+.project footer svg {
+  color: #73fb58;
+  flex: none;
+}
+.project-info ol {
+  display: grid;
+  gap: 11px;
+  padding-left: 22px;
+  margin: 0 0 8px;
+  list-style: decimal;
+}
+.project-info li {
+  padding-left: 4px;
+}
+.project-info li::marker {
+  font-weight: 750;
+  color: #73fb58;
+}
+.project-info .launch {
+  margin-top: auto;
+}
+.project footer {
+  padding: 26px 0 12px;
+}
+.project footer span {
+  display: block;
+  margin-top: 3px;
+}
+@media (max-width: 1090px) {
+  .project-games {
+    grid-template-columns: 1fr;
+  }
+  .project-games a {
+    gap: 9px;
+  }
+  .project-art > div {
+    width: 78px;
+  }
+  .project-intro {
+    grid-template-columns: 1fr 240px;
+    gap: 12px;
+  }
+}
+@media (max-width: 880px) {
+  .project-info {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 650px) {
+  .project header {
+    flex-wrap: wrap;
+    margin-bottom: 16px;
+  }
+  .project h1 {
+    font-size: 30px;
+  }
+  .project-intro {
+    grid-template-columns: 1fr;
+    padding: 22px;
+  }
+  .project-art {
+    grid-row: 1;
+    padding: 14px 0 18px;
+  }
+  .project-art:before {
+    inset: -32px -25% 0;
+  }
+  .project-intro h2 {
+    font-size: 32px;
+    gap: 8px;
+  }
+  .project-title {
+    font-size: 20px;
+  }
+}
